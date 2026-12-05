@@ -1,4 +1,4 @@
-# Hayat Care (`tiryaqgo-app`)
+# Hayat Care
 
 **Hayat Care** is a cross-platform healthcare services and medical supplies mobile application built with **Expo**, **React Native**, **Expo Router**, and **Firebase**.
 
@@ -65,8 +65,8 @@
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/furryai160-tech/tiryaqgo-app.git
-   cd tiryaqgo-app
+   git clone https://github.com/furryai160-tech/HayatCareapp.git
+   cd HayatCareapp
    ```
 
 2. Install dependencies:
