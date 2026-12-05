@@ -1,6 +1,6 @@
-# TiryaqGo App (`tiryaqgo-app`)
+# Hayat Care (`tiryaqgo-app`)
 
-A cross-platform healthcare services and medical supplies mobile application built with **Expo**, **React Native**, **Expo Router**, and **Firebase**.
+**Hayat Care** is a cross-platform healthcare services and medical supplies mobile application built with **Expo**, **React Native**, **Expo Router**, and **Firebase**.
 
 ## Features & Modules
 
